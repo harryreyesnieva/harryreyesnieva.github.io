@@ -10,6 +10,16 @@
   doi: 10.64898/2026.06.02.26354471
 -
   type: preprint
+  title: "Dynamic near-term risk prediction of clinically significant immune-related adverse events using longitudinal electronic health records"
+  authors: Gong L, Agyekum A, Aswani N, <u><b>Reyes Nieva H</b></u>, Hur C
+  server: medRxiv [Preprint]
+  year: 2026
+  month: October
+  pdf: https://www.medrxiv.org/content/10.64898/2026.10.06.26364907
+  url: https://www.medrxiv.org/content/10.64898/2026.10.06.26364907
+  doi: 10.64898/2026.10.06.26364907
+-
+  type: preprint
   title: "Pretreatment Prediction of Cumulative Immune-Related Adverse Event Risk and Phenotype-Informed Competing-Risk Stratification"
   authors: Gong L, <u><b>Reyes Nieva H</b></u>, Yang JY, Aswani N, Wei A, Hur C
   server: Under Review
