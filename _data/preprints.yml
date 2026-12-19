@@ -1,15 +1,5 @@
 -
   type: preprint
-  title: "Comfort with AI for HIV Prevention Among Cisgender Women in New York City"
-  authors: <u><b>Reyes Nieva H</b></u>, Flanagan M, Huang S, Theodore DA, Nkodo AF, Parkinson M, Hill S, McAndrew M, Benitez JA, Peralta H, Amesty S, Zucker JE, Sobieszczyk M, Castor D
-  server: medRxiv [Preprint]
-  year: 2026
-  month: June
-  pdf: https://www.medrxiv.org/content/10.64898/2026.06.02.26354471
-  url: https://www.medrxiv.org/content/10.64898/2026.06.02.26354471
-  doi: 10.64898/2026.06.02.26354471
--
-  type: preprint
   title: "Dynamic near-term risk prediction of clinically significant immune-related adverse events using longitudinal electronic health records"
   authors: Gong L, Agyekum A, Aswani N, <u><b>Reyes Nieva H</b></u>, Hur C
   server: medRxiv [Preprint]
@@ -20,34 +10,54 @@
   doi: 10.64898/2026.10.06.26364907
 -
   type: preprint
-  title: "Pretreatment Prediction of Cumulative Immune-Related Adverse Event Risk and Phenotype-Informed Competing-Risk Stratification"
-  authors: Gong L, <u><b>Reyes Nieva H</b></u>, Yang JY, Aswani N, Wei A, Hur C
-  server: Under Review
-  year: 2026
-  month:
-  pdf:
-  url:
-  doi:
--
-  type: preprint
   title: "Development of Machine Learning-Based Models to Predict Disengagement from HIV Prevention Care"
   authors: Zucker J, Huang S, <u><b>Reyes Nieva H</b></u>, Heck CJ, Meyers K, Gordon P, Yin M, Carnevale C, La Sota E, Kim TY, Li J, Klein J, Flanagan M, Elhadad N, Sobieszczyk ME, Castor D
   server: Under Review
-  year: 2026
+  year:
   month:
   pdf:
   url:
   doi:
 -
   type: preprint
-  title: "Generative Artificial Intelligence in Medical Education and Participatory Research for Social Action: A Human and AI Comparative Analysis"
-  authors: Juniu S, Castor D, <u><b>Reyes Nieva H</b></u>, Charon R, Amesty S
-  server: medRxiv [Preprint]
-  year: 2026
-  month: May
-  pdf: https://www.medrxiv.org/content/10.64898/2026.05.14.26351842
-  url: https://www.medrxiv.org/content/10.64898/2026.05.14.26351842
-  doi: 10.64898/2026.05.14.26351842
+  title: "Early uptake and impact of DoxyPEP among male HIV PrEP users: a cross-sectional analysis of New York City health information exchange data"
+  authors: Tucker E, <u><b>Reyes Nieva H</b></u>, Castor D, Yin MT,  Gordon P, Elhadad N, Zucker J
+  server: Under Review
+  year:
+  month:
+  pdf:
+  url:
+  doi:
+-
+  type: preprint
+  title: "Prevalence and correlates of intimate partner violence among men who have sex with men in an HIV prevention program in New York City: A cross-sectional study"
+  authors: Huang S, <u><b>Reyes Nieva H</b></u>, Heck CJ, Carnevale C, La Sota E, Kim TY, Klein J, Flanagan MH, Theodore D, Meyers K, Cohall A, Gordon P, Sobieszczyk ME, Castor D, Zucker J
+  server: Under Review
+  year:
+  month:
+  pdf:
+  url:
+  doi:
+-
+  type: preprint
+  title: "HIV testing and treatment gaps in subgroups of men with HIV: Pooled findings from seven population-based surveys in eastern and southern Africa"
+  authors: Heck CJ, Quigee D, Ganesan K, Wallach S, Mitchell SL, Farley SM, <u><b>Reyes Nieva H</b></u>, Howard A, Zucker J, Sobieszczyk M, Wiant S, Justman J, El-Sadr W, Castor D
+  server: Under Review
+  year:
+  month:
+  pdf:
+  url:
+  doi:
+-
+  type: preprint
+  title: "HIV prevalence and recency among subgroups of women with overlapping characteristics in eastern and southern Africa: Findings from seven population-based surveys"
+  authors: Heck CJ, Quigee D, Wallach S, Zucker J, Ganesan K, Mitchell S, Farley S, Sobieszczyk ME, Howard A, <u><b>Reyes Nieva H</b></u>, Wiant S, Justman J, El-Sadr W, Castor D
+  server: Under Review
+  year:
+  month:
+  pdf:
+  url:
+  doi:
 -
   type: preprint
   title: The Impact of Evolving Endometriosis Guidelines on Diagnosis and Observational Health Studies

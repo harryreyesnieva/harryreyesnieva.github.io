@@ -1,5 +1,45 @@
 -
   type: journal
+  title: "Comfort with AI for HIV Prevention Among Cisgender Women in New York City"
+  authors: <u><b>Reyes Nieva H</b></u>, Flanagan M, Huang S, Theodore DA, Nkodo AF, Parkinson M, Hill S, McAndrew M, Benitez JA, Peralta H, Amesty S, Zucker JE, Sobieszczyk M, Castor D
+  journal: Open Forum Infectious Diseases
+  year: 2027
+  month: Forthcoming
+  pdf: https://www.medrxiv.org/content/10.64898/2026.06.02.26354471
+  url: https://www.medrxiv.org/content/10.64898/2026.06.02.26354471
+  doi: 10.64898/2026.06.02.26354471
+-
+  type: journal
+  title: "Pretreatment Prediction of Cumulative Immune-Related Adverse Event Risk and Phenotype-Informed Competing-Risk Stratification"
+  authors: Gong L, <u><b>Reyes Nieva H</b></u>, Yang JY, Aswani N, Wei A, Hur C
+  journal: JCO Clinical Cancer Informatics
+  year: 2027
+  month: Forthcoming
+  pdf:
+  url:
+  doi:
+-
+  type: journal
+  title: "Doxycycline Postexposure Prophylaxis and Bacterial Sexually Transmitted Infections Among Adults Assigned Male at Birth"
+  authors: Zucker J, Huang S, Schrillkrut D, Flanagan M, Theodore DA, <u><b>Reyes Nieva H</b></u>, Heck CJ, Carnevale C, Meyers K, Borrell LN, Uhlemann AC, Sobieszczyk ME, Castor D
+  journal: JAMA Network Open
+  year: 2027
+  month: Forthcoming
+  pdf:
+  url:
+  doi:
+-
+  type: journal
+  title: "Methodological Lessons from a Human and GenAI Comparison in Photovoice"
+  authors: Juniu S, Castor D, <u><b>Reyes Nieva H</b></u>, Charon R, Amesty S
+  journal: New Trends in Qualitative Research
+  year: 2026
+  month: Dec
+  pdf: https://publi.ludomedia.org/index.php/ntqr/en/article/view/1354/1370
+  url: https://publi.ludomedia.org/index.php/ntqr/en/article/view/1354
+  doi: 10.36367/ntqr.22.4.2026.e1354
+-
+  type: journal
   title: "Trends in Triple-Site Testing for Chlamydia and Gonorrhea in New York City: A Cross-sectional Study Using Health Information Exchange Data"
   authors: Tucker E, <u><b>Reyes Nieva H</b></u>, Castor D, Yin MT,  Gordon P, Elhadad N, Zucker J
   journal: Sexually Transmitted Diseases
